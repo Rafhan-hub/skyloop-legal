@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support — Mini POS</title>
+<meta name="description" content="Help and contact for Mini POS, the offline point-of-sale app for small shops.">
+<meta name="theme-color" content="#00857c">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="mark">🛟</div>
+    <div>
+      <h1>Support</h1>
+      <p>Mini POS — point of sale for small shops</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="tabs">
+  <a href="index.html">Overview</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="support.html" aria-current="page">Support</a>
+  <a href="terms.html">Terms</a>
+</nav>
+
+<p class="lede">
+  Email <a href="mailto:skyloopapps@gmail.com">skyloopapps@gmail.com</a> and
+  we'll get back to you. Include your device model and OS version — it saves a
+  round trip.
+</p>
+
+<div class="card">
+  <h3>Before you write in</h3>
+  <p>
+    Your data lives only on your device, so <strong>export a backup before
+    uninstalling, resetting, or changing phones</strong>: Settings → Backup →
+    Export backup. Without it there is no copy for anyone to restore, including us.
+  </p>
+</div>
+
+<h2>Common questions</h2>
+
+<h3>Does it work without internet?</h3>
+<p>
+  Yes — that is the point. Every feature works with no connection: selling,
+  scanning, stock, customers, receipts and reports. The app makes no network
+  requests at all.
+</p>
+
+<h3>How do I move to a new phone?</h3>
+<p>
+  On the old phone: Settings → Backup → <strong>Export backup</strong>, and save
+  the file somewhere you can reach (email it to yourself, or put it in a cloud
+  drive). On the new phone: install Mini POS, then Settings → Backup →
+  <strong>Restore backup</strong> and pick that file. The app closes the restore
+  on the next launch, so reopen it once when prompted.
+</p>
+
+<h3>Which receipt printers work?</h3>
+<p>
+  Any generic Bluetooth thermal printer that speaks <strong>ESC/POS</strong> —
+  the common 58 mm and 80 mm receipt printers. Pair the printer in your phone's
+  Bluetooth settings first, then choose it in Settings → Thermal printer and
+  print a test page. If the paper width looks wrong, switch between 58 mm and
+  80 mm there.
+</p>
+
+<h3>The camera won't scan a barcode</h3>
+<p>
+  Check that you allowed camera access, give the code even lighting, and hold
+  roughly 10–15 cm away. Damaged or very small codes may not read — you can
+  always type the number into the SKU field by hand.
+</p>
+
+<h3>Can I import my products from a spreadsheet?</h3>
+<p>
+  Yes. Export your list as CSV with a <code>name</code> and <code>price</code>
+  column — <code>sku</code>, <code>cost</code>, <code>category</code> and
+  <code>stock</code> are optional — then use Products → Import. Categories are
+  created automatically as they are encountered.
+</p>
+
+<h3>A customer owes me money. How do I track it?</h3>
+<p>
+  At checkout choose <strong>Account</strong>, pick the customer (or add them on
+  the spot), and optionally enter what they are paying now. The rest goes on
+  their tab. Their statement lists every credit sale and repayment, and
+  <em>Record payment</em> settles all or part of it. Balances are calculated
+  from your sales, so they cannot drift out of step.
+</p>
+
+<h3>Can two devices share one shop?</h3>
+<p>
+  Not yet. Each device keeps its own database. Multi-device sync is planned;
+  for now, move data between devices with backup export and restore.
+</p>
+
+<h3>I made a mistake on a sale</h3>
+<p>
+  Open the sale in Sales history. <strong>Refund</strong> returns chosen items
+  line by line and puts the stock back; <strong>Void</strong> cancels the whole
+  sale. Both keep the original record, so your history stays honest.
+</p>
+
+<h3>How do I remove all my data?</h3>
+<p>
+  Uninstall the app — that deletes the database and every attached image. Any
+  backup file you exported yourself is separate; delete that wherever you saved
+  it.
+</p>
+
+<h2>Reporting a problem</h2>
+<p>
+  There is no crash reporting in the app, so we only learn about bugs when
+  someone tells us. A useful report has:
+</p>
+<ul>
+  <li>What you did, and what happened instead</li>
+  <li>Device model and OS version (e.g. iPhone 13, iOS 26)</li>
+  <li>The app version, from the bottom of Settings</li>
+  <li>A screenshot, if the problem is visible</li>
+</ul>
+<p>
+  Please don't send us your backup file unless we ask — it contains your whole
+  shop's records, and we would rather not hold a copy.
+</p>
+
+<footer>
+  <p>
+    Mini POS is published by Skyloop Apps ·
+    <a href="index.html">Overview</a> ·
+    <a href="privacy.html">Privacy</a> ·
+    <a href="terms.html">Terms</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>
